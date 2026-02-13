@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>solodevlog — Free macOS Utilities</title>
+  <meta name="description" content="Open-source macOS menu bar utilities: BrightBar, MicToggle, DockLens. Free, lightweight, built with Swift.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="hero">
+    <div class="container">
+      <h1 class="brand">solodevlog</h1>
+      <p class="tagline">Free &amp; open-source macOS utilities</p>
+      <p class="subtitle">Lightweight menu bar tools built with Swift. No Electron. No subscriptions.</p>
+    </div>
+  </header>
+
+  <!-- Apps -->
+  <main class="container">
+    <section class="apps">
+
+      <!-- BrightBar -->
+      <article class="app-card">
+        <img src="https://github.com/solodevlog/BrightBar/releases/download/v1.0.0/AppIcon.png" alt="BrightBar" class="app-icon" width="96" height="96">
+        <h2>BrightBar</h2>
+        <p class="app-tagline">Control external monitor brightness with native macOS hotkeys</p>
+        <ul class="features">
+          <li>F1/F2 hotkeys with interactive OSD</li>
+          <li>Menu bar slider &amp; multi-monitor support</li>
+          <li>DDC/CI over I2C (Apple Silicon)</li>
+        </ul>
+        <div class="app-actions">
+          <a href="https://github.com/solodevlog/BrightBar/releases/latest" class="btn btn-primary">Download DMG</a>
+          <a href="https://github.com/solodevlog/BrightBar" class="btn btn-secondary">GitHub</a>
+        </div>
+      </article>
+
+      <!-- MicToggle -->
+      <article class="app-card">
+        <img src="https://github.com/solodevlog/MicToggle/releases/download/v1.0.0/AppIcon.png" alt="MicToggle" class="app-icon" width="96" height="96">
+        <h2>MicToggle</h2>
+        <p class="app-tagline">Mute your microphone system-wide with a single hotkey</p>
+        <ul class="features">
+          <li>Global hotkey (configurable)</li>
+          <li>Red/green menu bar indicator</li>
+          <li>Sound feedback &amp; auto-detection</li>
+        </ul>
+        <div class="app-actions">
+          <a href="https://github.com/solodevlog/MicToggle/releases/latest" class="btn btn-primary">Download DMG</a>
+          <a href="https://github.com/solodevlog/MicToggle" class="btn btn-secondary">GitHub</a>
+        </div>
+      </article>
+
+      <!-- DockLens -->
+      <article class="app-card">
+        <img src="https://github.com/solodevlog/DockLens/releases/download/v1.0.0/AppIcon.png" alt="DockLens" class="app-icon" width="96" height="96">
+        <h2>DockLens</h2>
+        <p class="app-tagline">Live window previews when hovering over Dock icons</p>
+        <ul class="features">
+          <li>Hover-to-preview with live thumbnails</li>
+          <li>Click to switch to specific window</li>
+          <li>Multi-window &amp; minimized window support</li>
+        </ul>
+        <div class="app-actions">
+          <a href="https://github.com/solodevlog/DockLens/releases/latest" class="btn btn-primary">Download DMG</a>
+          <a href="https://github.com/solodevlog/DockLens" class="btn btn-secondary">GitHub</a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Support -->
+    <section class="support">
+      <h2>Support Development</h2>
+      <p>These tools are free and open-source. If they save you time, consider supporting their development.</p>
+      <div class="donate-buttons">
+        <a href="https://github.com/sponsors/solodevlog" class="btn btn-donate btn-sponsors">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 008 13.393a20.561 20.561 0 003.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.749.749 0 01-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5z"/></svg>
+          GitHub Sponsors
+        </a>
+        <a href="https://buymeacoffee.com/solodevlog" class="btn btn-donate btn-bmac">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.216 6.415l-.132-.666c-.119-.598-.388-1.163-1.001-1.379-.197-.069-.42-.098-.57-.241-.152-.143-.196-.366-.231-.572-.065-.378-.125-.756-.192-1.133-.057-.325-.102-.69-.25-.987-.195-.4-.597-.634-.996-.788a5.723 5.723 0 00-.626-.194c-1-.263-2.05-.36-3.077-.416a25.834 25.834 0 00-3.7.062c-.915.083-1.88.184-2.75.5-.318.116-.646.256-.888.501-.297.302-.393.77-.177 1.146.154.267.415.456.692.58.36.162.737.284 1.123.366 1.075.238 2.189.331 3.287.37 1.218.05 2.437.01 3.65-.118.299-.033.598-.073.896-.119.352-.054.578-.513.474-.834-.124-.383-.457-.531-.834-.473-.466.074-.96.108-1.382.146-1.177.08-2.358.082-3.536.006a22.228 22.228 0 01-1.157-.107c-.086-.01-.18-.025-.258-.036-.243-.036-.484-.08-.724-.13-.111-.027-.111-.185 0-.212h.005c.277-.06.557-.108.838-.147h.002c.131-.009.263-.032.394-.048a25.076 25.076 0 013.426-.12c.674.019 1.347.062 2.014.144.074.009.148.017.222.026.293.036.104.583-.189.547-.357-.043-.717-.08-1.078-.103l-.015-.002c-.56-.037-1.122-.058-1.684-.053a24.065 24.065 0 00-2.378.136l-.019.002a8.18 8.18 0 00-.086.013c-.14.02-.279.042-.418.066l.005-.001a8.728 8.728 0 00-1.036.241 2.39 2.39 0 00-.262.1c-.024.011-.038.025-.038.025l-.01.008a.391.391 0 00-.153.37c.057.249.238.385.489.413.134.015.273.018.41.016a32.294 32.294 0 003.464-.17c.468-.046.935-.104 1.4-.176.088-.014.179-.012.263.014.197.063.253.294.19.472z"/><path d="M7 17.5c0 .828-.448 1.5-1 1.5s-1-.672-1-1.5S5.448 16 6 16s1 .672 1 1.5z"/><path d="M20.5 10v1.5a5.5 5.5 0 01-5.5 5.5H9a5.5 5.5 0 01-5.5-5.5V10h17z"/></svg>
+          Buy Me a Coffee
+        </a>
+        <a href="https://ko-fi.com/solodevlog" class="btn btn-donate btn-kofi">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 3.011.723 4.311zm6.173.478c-.928.116-1.682.028-1.682.028V7.284h1.77s1.971.551 1.971 2.638c0 1.913-.985 2.667-2.059 3.015z"/></svg>
+          Ko-fi
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>All apps are <a href="https://opensource.org/licenses/MIT">MIT licensed</a> — free and open source.</p>
+      <p><a href="https://github.com/solodevlog">github.com/solodevlog</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
